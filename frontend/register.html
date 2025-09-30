@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <style>
+        body{
+            margin: 0;
+            background: linear-gradient(135deg,
+                #92C7CF,
+                #FBF9F1
+            );
+            text-decoration: none;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .card{
+            /* From https://css.glass */
+            background: rgba(255, 255, 255, 0.459);
+            border-radius: 16px;
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+            backdrop-filter: blur(1.6px);
+            -webkit-backdrop-filter: blur(1.6px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            padding: 2rem;
+            width: 20rem;
+            justify-content: center;
+            margin: 10rem;
+            margin-left: 35rem;
+        }
+
+        h1{
+            font-size: 2rem;
+            text-align: center;
+            font-weight: 500;
+            margin-top: -1rem;
+        }
+
+        .lbl{
+            font-size: 16px;
+            font-weight: 500;
+        }
+        .inpt{
+            margin-top: 10px;
+            border-radius: 5px;
+            padding: 14px;
+            width: 18.5rem;
+        }
+
+        .btn {
+            border: none;
+            border-radius: 5px;
+            background-color: #82afb7;
+            color: #fff;
+            text-decoration: none;
+            padding: 10px;
+            padding-left: 8.8rem;
+            padding-right: 8.8rem;
+        }
+
+        .btn a{
+            text-decoration: none;
+            color: #fff;
+        }
+        
+        .btn:hover {
+            background-color: #79a5ac;
+        }
+
+        p a{
+            text-decoration: none;
+            color: #63868c;
+        }
+    </style>
+</head>
+<body>
+    <div class="all">
+        <div class="card">
+            <h1>Register</h1>
+            <form action="login.html">
+                <label for="" class="lbl">Username</label> <br>
+                <input type="text" name="text" id="text" class="inpt" placeholder="Username"><br><br>
+
+                <label for="" class="lbl">Email</label><br>
+                <input type="email" name="email" id="email" class="inpt" placeholder="Email"><br><br>
+
+                <label for="" class="lbl">Password</label> <br>
+                <input type="password" name="Password" id="Password" class="inpt" placeholder="Password"> <br><br>
+
+                <button class="btn">
+                    <a href="login.html">Submit</a>
+                </button>
+                <p>
+                    Sudah punya akun? <a href="login.html">Login disini!</a>
+                </p>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
